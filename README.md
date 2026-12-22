@@ -11,3 +11,6 @@ WordPress &amp; full-stack web developer from Nepal 🇳🇵 — building <a hre
 
 ### 🛠️ Tools & Hosting
 <img src="assets/tools.svg" alt="Git, GitHub, GitHub Actions, npm, Linux, cPanel, DirectAdmin">
+
+### 🤖 AI Tools
+<img src="assets/ai.svg" alt="Claude, ChatGPT, Google Gemini, Microsoft Copilot, Perplexity AI, Grok, DeepSeek, Meta AI, Mistral Le Chat, Poe, Pi AI, Character.AI, You.com, Qwen, Kimi AI, HuggingChat, Phind">
