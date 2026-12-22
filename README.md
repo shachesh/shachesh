@@ -32,3 +32,4 @@ WordPress & full-stack web developer from Nepal 🇳🇵 — building [zolingu.c
 ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
+![DirectAdmin](https://img.shields.io/badge/DirectAdmin-1E6FBA?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTIgM2gyMHY4SDJ6bTMgM3YyaDJWNnpNMiAxM2gyMHY4SDJ6bTMgM3YyaDJ2LTJ6Ii8+PC9zdmc+&logoColor=white)
