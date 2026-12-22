@@ -14,3 +14,6 @@ WordPress &amp; full-stack web developer from Nepal 🇳🇵 — building <a hre
 
 ### 🤖 AI Tools
 <img src="assets/ai.svg" alt="Claude, ChatGPT, Google Gemini, Microsoft Copilot, Perplexity AI, Grok, DeepSeek, Meta AI, Mistral Le Chat, Poe, Pi AI, Character.AI, You.com, Qwen, Kimi AI, HuggingChat, Phind">
+
+### 📈 AI SEO & Marketing
+<img src="assets/seo.svg" alt="Surfer SEO, Semrush AI, Ahrefs, Frase, Clearscope, MarketMuse, SE Ranking, NeuronWriter, Outranking, Rank Math Content AI, Alli AI, Jasper, Ocoya, Predis.ai, AdCreative.ai, Pencil AI, Albert.ai, Brand24, Brandwatch, HubSpot AI">
